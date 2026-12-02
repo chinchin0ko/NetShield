@@ -1,8 +1,20 @@
+<p align="center">
+  <img src="app/assets/logo.png" alt="NetShield" width="120">
+</p>
+
 # NetShield VPN
 
 VPN con cifrado, detección de amenazas y protección ante fallos de conexión.
 
 NetShield es una VPN que no solo cifra tu tráfico: lo inspecciona en busca de amenazas conocidas, filtra el DNS malicioso y bloquea todo el tráfico si el túnel se cae. Está hecha con Flutter (la app), Python + FastAPI (la API), WireGuard (el túnel), Suricata (la detección) y Pi-hole + CoreDNS (el filtro DNS).
+
+## Acerca de
+
+NetShield es el proyecto final de Seguridad Informática de Juan Manuel Camacho Gómez (ModalSoft - 7°C, Universidad Politécnica de Chiapas). Es una VPN completa: cifra el tráfico con WireGuard, detecta amenazas con Suricata, filtra el DNS con Pi-hole y bloquea todo si el túnel se cae (Kill Switch). Funciona en Linux, Windows y Android, con app gráfica, CLI y alertas en tiempo real.
+
+<p align="center">
+  <img src="app/assets/preview.png" alt="NetShield en Android, conectado" width="300">
+</p>
 
 ## Las cuatro capas
 
