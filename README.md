@@ -180,7 +180,7 @@ python -m pytest -q
 
 Hecho y verificado: túnel WireGuard en Linux/Windows/Android, Kill Switch en los tres, alertas reales de Suricata (dos sensores, ~6000 + 858 reglas), notificaciones push en Android y de escritorio en Linux, filtro DNS Pi-hole + CoreDNS, paquetes .deb/.rpm/Arch, instalador de Windows, CLI con `nsv`, mapa animado de la ruta VPN en escritorio y Android.
 
-Pendiente: probar la versión de Windows en un PC real (túnel, alerta del sensor y Kill Switch), iOS, grabar el video demostrativo, y los controles de producción (protección contra abuso del registro, recuperación de cuenta, renovación de certificados, firma de paquetes).
+Pendiente: iOS, grabar el video demostrativo, y los controles de producción (protección contra abuso del registro, recuperación de cuenta, renovación de certificados, firma de paquetes).
 
 ## Licencia
 
